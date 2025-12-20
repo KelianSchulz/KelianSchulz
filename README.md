@@ -5,11 +5,10 @@ I'm a future researcher in AI — driven by a vision far beyond applications.
 ## 🧠 What I work on
 
 - 📌 **Current Project:**  
-  `Visional Reasoning Inside CNNs`  
-  This project is part of a long-term research preparation for high-impact, explainable AI work
-
+  `Testing MC Dropout and Evaluating Uncertainty`  
+  
 - 🛠️ **Skills & Topics:**  
- Applied Mathematics · Deep Learning · Interpretability
+  Mathematics · Deep Learning · Interpretability
 - 🧪 **Upcoming:**  
   Building a strong research portfolio during my studies — to one day contribute to high-impact fundamental research in AI.
 
@@ -20,7 +19,7 @@ I don't want to just apply what others created.
 I want to understand, build, and shape the very mechanisms  
 that carry AI into a future we can trust.
 
-> *I believe in responsible, interpretable AGI —  
+> *I believe in responsible, interpretable AI —  
 designed not just for power,  
 but for clarity, understanding, and long-term safety.*
 
@@ -32,7 +31,7 @@ That's who I strive to be.
 
 I hope this work becomes part of something even greater —  
 a life of meaning, research, and deep love.  
-For the one I'm already building this for.
+
 
 ---
 
